@@ -1,0 +1,73 @@
+# TudyHomes Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>Bu komut sadece oyuncular tarafından kullanılabilir.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  sethome-usage:
+    type: CHAT
+    text: "<gray>Kullanım: <white>/sethome <ev-adı></white></gray>"
+
+  delhome-usage:
+    type: CHAT
+    text: "<gray>Kullanım: <white>/delhome <ev-adı></white></gray>"
+
+  invalid-home-name:
+    type: CHAT
+    text: "<gray>Geçersiz ev adı. Sadece harf, rakam, tire (-) ve alt çizgi (_) kullanabilirsin.</gray>"
+
+  home-limit-reached:
+    type: ACTIONBAR
+    text: "<gray>Maksimum ev hakkına ulaştın. (<white><current>/<limit></white>)</gray>"
+
+  home-set:
+    type: ACTIONBAR
+    text: "<white><home></white> <gray>evi kaydedildi. (<aqua><current>/<limit></aqua>)</gray>"
+
+  home-updated:
+    type: ACTIONBAR
+    text: "<white><home></white> <gray>evinin konumu güncellendi.</gray>"
+
+  home-deleted:
+    type: ACTIONBAR
+    text: "<white><home></white> <gray>evi silindi.</gray>"
+
+  home-not-found:
+    type: CHAT
+    text: "<white><home></white> <gray>adında bir ev bulunamadı.</gray>"
+
+  no-homes:
+    type: CHAT
+    text: "<gray>Henüz kayıtlı bir evin yok. <white>/sethome <ad></white> ile ekleyebilirsin.</gray>"
+
+  world-not-loaded:
+    type: CHAT
+    text: "<white><home></white> <gray>evinin bulunduğu dünya şu anda yüklü değil.</gray>"
+
+  teleport-warmup:
+    type: ACTIONBAR
+    text: "<white><home></white> <gray>evine ışınlanılıyor... <aqua><seconds> sn</aqua> (Hareket etme)</gray>"
+
+  teleport-cancelled:
+    type: TITLE
+    text: "<white>Işınlanma iptal edildi</white>"
+    subtitle: "<gray>Hareket ettiğin için işlem iptal oldu.</gray>"
+
+  teleport-success:
+    type: TITLE
+    text: "<aqua><home></aqua>"
+    subtitle: "<gray>Evine ışınlandın.</gray>"
+
+  already-teleporting:
+    type: ACTIONBAR
+    text: "<gray>Zaten devam eden bir ışınlanma işlemin var.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyHomes yapılandırması ve mesajları yenilendi.</gray>"

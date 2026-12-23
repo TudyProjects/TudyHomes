@@ -1,0 +1,37 @@
+name: TudyHomes
+version: '${version}'
+main: com.tudysmp.tudyhomes.TudyHomesPlugin
+api-version: '26.4.1'
+description: TudySMP için modern GUI tabanlı ev yönetim eklentisi.
+authors:
+  - TudySMP
+commands:
+  sethome:
+    description: Bulunduğun konuma ev kaydeder.
+    aliases: [evayarla]
+    usage: /sethome <ev-adı>
+  delhome:
+    description: Belirtilen evi siler.
+    aliases: [evsil]
+    usage: /delhome <ev-adı>
+  homes:
+    description: Evler menüsünü açar.
+    aliases: [evler]
+    usage: /homes
+  home:
+    description: Belirtilen eve ışınlanır veya evler menüsünü açar.
+    aliases: [ev]
+    usage: /home [ev-adı]
+  tudyhomes:
+    description: TudyHomes yönetim komutu.
+    usage: /tudyhomes reload
+permissions:
+  tudyhomes.admin:
+    description: TudyHomes yönetim ve reload yetkisi.
+    default: op
+  tudyhomes.bypass.warmup:
+    description: Işınlanma bekleme süresini atlar.
+    default: op
+  tudyhomes.limit.unlimited:
+    description: Sınırsız ev hakkı verir.
+    default: op

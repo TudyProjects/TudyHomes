@@ -1,0 +1,110 @@
+# TudyHomes Yapılandırması (MiniMessage formatı desteklenir)
+
+# Oyuncu verilerinin tutulduğu depolama. Desteklenen: sqlite (ileride: mysql)
+storage:
+  type: sqlite
+  # Eklenti klasörüne göre göreceli yol (otomatik küçük harfe çevrilir)
+  file: "data/tudyhomes.db"
+
+limits:
+  default: 3
+  # Yetki bazlı limit örneği: tudyhomes.limit.5, tudyhomes.limit.10
+  # Sınırsız ev için: tudyhomes.limit.unlimited
+  permission-prefix: "tudyhomes.limit."
+
+teleport:
+  warmup-seconds: 3
+  cancel-on-move: true
+  bypass-permission: "tudyhomes.bypass.warmup"
+
+dimensions:
+  normal:
+    name: "Dünya"
+    material: "GRASS_BLOCK"
+  nether:
+    name: "Nether"
+    material: "NETHERRACK"
+  the_end:
+    name: "End"
+    material: "END_STONE"
+  custom:
+    name: "Özel Dünya"
+    material: "ENDER_PEARL"
+
+gui:
+  homes:
+    title: "<dark_gray>EVLER · <aqua><player></aqua>"
+    filler-material: "GRAY_STAINED_GLASS_PANE"
+    prev-page-material: "ARROW"
+    prev-page-name: "<aqua>← Önceki Sayfa</aqua>"
+    next-page-material: "ARROW"
+    next-page-name: "<aqua>Sonraki Sayfa →</aqua>"
+    info-material: "OAK_DOOR"
+    info-name: "<aqua>Ev Bilgisi</aqua>"
+    info-lore:
+      - "<gray>Kayıtlı Evler: <white><current></white><dark_gray>/</dark_gray><white><limit></white></gray>"
+      - "<gray>Sayfa: <white><page></white><dark_gray>/</dark_gray><white><total_pages></white></gray>"
+      - ""
+      - "<aqua>/sethome <ad></aqua> <gray>ile yeni ev ekle</gray>"
+    home-item-name: "<aqua><home></aqua>"
+    home-item-lore:
+      - "<gray>Ev Adı: <white><home></white></gray>"
+      - "<gray>Boyut: <white><dimension></white></gray>"
+      - "<gray>Kurulma Tarihi: <white><date></white></gray>"
+      - ""
+      - "<green>▸ Sol Tık: <white>Işınlan</white></green>"
+      - "<red>▸ Sağ Tık: <white>Evi Sil</white></red>"
+
+  confirm-delete:
+    title: "<gray>EV SİLİNSİN Mİ? · <white><home></white>"
+    filler-material: "GRAY_STAINED_GLASS_PANE"
+    cancel-material: "RED_CONCRETE"
+    cancel-name: "<red>İPTAL</red>"
+    cancel-lore:
+      - "<gray>Silme işlemini iptal et</gray>"
+      - "<gray>ve evler menüsüne dön.</gray>"
+    confirm-material: "LIME_CONCRETE"
+    confirm-name: "<green>ONAYLA</green>"
+    confirm-lore:
+      - "<gray><white><home></white> evini kalıcı olarak sil.</gray>"
+
+sounds:
+  enabled: true
+  gui-open:
+    sound: "BLOCK_CHEST_OPEN"
+    volume: 0.6
+    pitch: 1.2
+  gui-click:
+    sound: "UI_BUTTON_CLICK"
+    volume: 0.7
+    pitch: 1.1
+  teleport-tick:
+    sound: "BLOCK_NOTE_BLOCK_HAT"
+    volume: 0.7
+    pitch: 1.2
+  teleport-success:
+    sound: "ENTITY_ENDERMAN_TELEPORT"
+    volume: 0.8
+    pitch: 1.1
+  teleport-cancel:
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 0.8
+    pitch: 0.9
+  home-set:
+    sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    volume: 0.8
+    pitch: 1.2
+  home-delete:
+    sound: "BLOCK_ANVIL_BREAK"
+    volume: 0.6
+    pitch: 1.0
+  error:
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 0.8
+    pitch: 1.0
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyHomes"
