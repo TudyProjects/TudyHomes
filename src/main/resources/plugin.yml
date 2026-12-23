@@ -4,7 +4,7 @@ main: com.tudysmp.tudyhomes.TudyHomesPlugin
 api-version: '26.4.1'
 description: TudySMP için modern GUI tabanlı ev yönetim eklentisi.
 authors:
-  - TudySMP
+  - tudy314
 commands:
   sethome:
     description: Bulunduğun konuma ev kaydeder.
