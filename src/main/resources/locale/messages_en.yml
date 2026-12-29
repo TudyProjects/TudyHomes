@@ -1,0 +1,73 @@
+# TudyHomes Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>This command can only be used by players.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  sethome-usage:
+    type: CHAT
+    text: "<gray>Usage: <white>/sethome <name></white></gray>"
+
+  delhome-usage:
+    type: CHAT
+    text: "<gray>Usage: <white>/delhome <name></white></gray>"
+
+  invalid-home-name:
+    type: CHAT
+    text: "<gray>Invalid home name. Only letters, numbers, dashes (-), and underscores (_) are allowed.</gray>"
+
+  home-limit-reached:
+    type: ACTIONBAR
+    text: "<gray>You reached your maximum home limit (<white><current>/<limit></white>).</gray>"
+
+  home-set:
+    type: ACTIONBAR
+    text: "<gray>Home <white><home></white> saved (<aqua><current>/<limit></aqua>).</gray>"
+
+  home-updated:
+    type: ACTIONBAR
+    text: "<gray>Home <white><home></white> location updated.</gray>"
+
+  home-deleted:
+    type: ACTIONBAR
+    text: "<gray>Home <white><home></white> deleted.</gray>"
+
+  home-not-found:
+    type: CHAT
+    text: "<gray>No home named <white><home></white> was found.</gray>"
+
+  no-homes:
+    type: CHAT
+    text: "<gray>You have no homes set. Use <white>/sethome <name></white> to create one.</gray>"
+
+  world-not-loaded:
+    type: CHAT
+    text: "<gray>The world for home <white><home></white> is not loaded.</gray>"
+
+  teleport-warmup:
+    type: ACTIONBAR
+    text: "<gray>Teleporting to <white><home></white> in <aqua><seconds>s</aqua> (Do not move)</gray>"
+
+  teleport-cancelled:
+    type: TITLE
+    text: "<white>Teleport cancelled</white>"
+    subtitle: "<gray>Cancelled because you moved.</gray>"
+
+  teleport-success:
+    type: TITLE
+    text: "<aqua><home></aqua>"
+    subtitle: "<gray>Teleported to your home.</gray>"
+
+  already-teleporting:
+    type: ACTIONBAR
+    text: "<gray>You already have a teleport in progress.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyHomes configuration and messages reloaded.</gray>"
